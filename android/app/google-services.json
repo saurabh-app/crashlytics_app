@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "432324735889",
+    "project_id": "crashlyticsapp-2da0b",
+    "storage_bucket": "crashlyticsapp-2da0b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:432324735889:android:e8e1f0bc29789d9451a030",
+        "android_client_info": {
+          "package_name": "com.example.crashlyticsapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZXYNIaJl11F6DtCEaea-yGu5A4gOCIeY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:432324735889:android:ab571b871c08c8ea51a030",
+        "android_client_info": {
+          "package_name": "com.example.craslytics_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZXYNIaJl11F6DtCEaea-yGu5A4gOCIeY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
